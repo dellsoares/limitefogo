@@ -13,7 +13,7 @@ Versão: pacote final com SEO técnico reforçado
 - JSON-LD normalizado: entidade local da empresa com identificador estável, WebSite, WebPage, Service, BreadcrumbList, CollectionPage/ItemList e FAQPage quando há conteúdo correspondente.
 - Dados de identidade empresarial padronizados: nome, razão social, CNPJ, telefone, endereço, área regional e LinkedIn institucional, com referências cruzadas pelo mesmo `@id`.
 - Imagens com dimensões intrínsecas, `alt` descritivo, carregamento lazy abaixo da dobra, `decoding=async` e preload da imagem principal.
-- Imagem de abertura da Home substituída por fotografia de treinamento da própria estrutura, removendo a foto externa creditada à AFP.
+- Imagem original do Hero da Home restaurada: Jônatas carregando um cão durante a operação de resgate, com crédito “Foto: Douglas Magno/AFP”. A imagem está no preload, no HTML, no JSON-LD e no sitemap de imagens.
 - Imagem social exclusiva para FAQ, favicon, Apple Touch Icon e Web Manifest.
 - Camada de eventos preparada para GTM/GA4 (`whatsapp_click`, `phone_click`, `quote_cta_click`, `lead_form_submit`), sem coletar dados pessoais.
 

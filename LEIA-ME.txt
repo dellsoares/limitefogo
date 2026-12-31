@@ -189,3 +189,14 @@ SEO TÉCNICO E VISIBILIDADE EM IA
 - analytics-events.js prepara eventos no dataLayer, mas GA4/GTM não estão ativos até receber o ID/container autorizado.
 - Leia SEO-IMPLEMENTACAO.md antes de publicar e siga o checklist pós-publicação.
 - A avaliação de 90 dias começa na publicação do novo pacote e na validação de rastreamento, não na data de criação dos arquivos.
+
+
+CORREÇÃO FINAL DO HERO E VERSÃO TEMPORÁRIA PARA GITHUB PAGES
+- A fotografia original do resgate do cão foi restaurada no Hero da Home.
+- Crédito preservado: Foto: Douglas Magno/AFP.
+- A imagem dog_rescue.webp é usada no Hero, no preload, na imagem principal do JSON-LD e no sitemap de imagens.
+- Os links internos e recursos com caminho absoluto foram adaptados ao caminho do projeto GitHub Pages: /limitefogo/.
+- O canonical, os dados estruturados de identidade e as URLs de SEO continuam apontando para https://limit.ind.br/, que é o domínio definitivo.
+- Esta versão é específica para a prévia https://dellsoares.github.io/limitefogo/. Quando migrar para o WordPress no domínio definitivo, remova o prefixo /limitefogo/ dos caminhos internos.
+- Para atualizar o repositório, substitua o conteúdo atual da raiz do repositório pelo conteúdo desta pasta, mantendo todas as subpastas.
+- A imagem social og-home.jpg é uma arte independente de compartilhamento; não substitui a fotografia do Hero.

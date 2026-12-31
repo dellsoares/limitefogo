@@ -2,19 +2,19 @@
   "name": "Limit é Fogo",
   "short_name": "Limit é Fogo",
   "description": "Treinamentos de segurança do trabalho, emergência e resgate.",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "/limitefogo/",
+  "scope": "/limitefogo/",
   "display": "standalone",
   "background_color": "#050505",
   "theme_color": "#050505",
   "icons": [
     {
-      "src": "/assets/icon-192.png",
+      "src": "/limitefogo/assets/icon-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/assets/icon-512.png",
+      "src": "/limitefogo/assets/icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
