@@ -1,0 +1,46 @@
+LIMIT É FOGO — LANDING PAGE PRIMEIROS SOCORROS E LEI LUCAS
+
+ROTA
+https://limit.ind.br/primeiros-socorros/
+
+OBJETIVO
+Apresentar a capacitação em primeiros socorros com foco especial em Lei Lucas, abordando três públicos: instituições, pais e responsáveis, e profissionais.
+
+ABORDAGEM ESTRATÉGICA
+1. Instituições:
+- cumprir a Lei Lucas quando aplicável;
+- preparar a equipe para resposta inicial;
+- fortalecer protocolos e transmitir segurança à comunidade.
+
+2. Pais e responsáveis:
+- cobrar preparo e transparência dos espaços frequentados por seus filhos;
+- verificar certificação, profissionais capacitados e organização da resposta.
+
+3. Profissionais:
+- atualizar a capacitação;
+- ampliar segurança para agir;
+- fortalecer a atuação no ambiente educacional e de cuidado.
+
+BASE LEGAL
+Lei Federal nº 13.722/2018 (Lei Lucas):
+- capacitação em noções básicas de primeiros socorros para professores e funcionários de estabelecimentos públicos e privados de educação básica e de estabelecimentos de recreação infantil;
+- oferta anual do curso para capacitação e/ou reciclagem;
+- quantidade de profissionais capacitados definida em regulamento;
+- conteúdo compatível com o público atendido;
+- kits de primeiros socorros;
+- certificação visível e nome dos capacitados;
+- integração com a rede de urgência e emergência.
+
+SEO
+- Title e meta description exclusivos.
+- Canonical.
+- Open Graph / Twitter Cards.
+- Dados estruturados Service, WebPage, BreadcrumbList e FAQPage.
+- Termos trabalhados: primeiros socorros, Lei Lucas, curso Lei Lucas, primeiros socorros nas escolas, capacitação de professores e funcionários, treinamento anual Lei Lucas, primeiros socorros em creches e escolas, Conselheiro Lafaiete.
+
+FORMULÁRIO
+- Monta uma mensagem e abre o WhatsApp da Limit.
+- Não armazena dados no site.
+
+OBSERVAÇÃO
+- A página evita generalizações indevidas sobre clubes e espaços infantis. O texto deixa claro que o enquadramento depende da natureza da atividade e das exigências aplicáveis.

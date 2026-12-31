@@ -1,0 +1,36 @@
+LIMIT É FOGO — LANDING PAGE PROTEÇÃO RESPIRATÓRIA
+
+ROTA DEFINITIVA
+https://limit.ind.br/protecao-respiratoria/
+
+ARQUIVOS
+- index.html: conteúdo, SEO on-page, dados estruturados, FAQ e formulário para WhatsApp.
+- styles.css: identidade visual compartilhada com as landing pages aprovadas, com complementos específicos.
+- script.js: menu mobile, animações, cards interativos, galeria, formulário e botão flutuante.
+- assets/: fotografias reais já utilizadas no site, logotipo, imagem Open Graph e pictogramas vetoriais.
+
+CONTEÚDO E SEO
+- Palavra-chave principal: treinamento de proteção respiratória.
+- Termos de apoio: curso de proteção respiratória, equipamentos de proteção respiratória (EPR), uso correto de respiradores, filtros respiratórios, Programa de Proteção Respiratória (PPR), proteção respiratória em espaços confinados, treinamento em Conselheiro Lafaiete.
+- Conteúdo orientado a NR-06, Portaria Consolidada MTE nº 2/2026 e recomendações do PPR da Fundacentro.
+- A página diferencia capacitação, seleção técnica dos equipamentos e implementação/gestão do PPR.
+- Não promete carga horária ou periodicidade universal, ensaio formal de vedação, elaboração do PPR, laudos ou autorização automática para atividades perigosas.
+- Dados estruturados: Service, WebPage, BreadcrumbList e FAQPage.
+
+IMAGENS
+- Utilizadas fotografias reais já existentes na estrutura do site: demonstração de proteção respiratória, máscaras, detector multigás, ventilação, sistema autônomo e preparação de equipamentos.
+- Não é necessário enviar novas fotos para esta versão.
+
+FORMULÁRIO
+- Nome, empresa, cidade, quantidade de participantes, treinamento, atividade, modalidade, equipamentos, período e detalhes.
+- Ao enviar, abre o WhatsApp (31) 98831-0690 com as informações organizadas.
+- O site não armazena os dados preenchidos; o usuário confirma o envio dentro do WhatsApp.
+
+PUBLICAÇÃO
+1. Faça backup do site atual.
+2. Envie a pasta /protecao-respiratoria/ inteira para a raiz pública do domínio.
+3. Publique junto as atualizações incluídas no pacote completo: Home, FAQ, sitemap e links internos das landing pages.
+4. Teste menu desktop/mobile, cards flipáveis, galeria, formulário, WhatsApp, imagens, canonical, links oficiais e dados estruturados.
+
+CONTATO
+WhatsApp: (31) 98831-0690.

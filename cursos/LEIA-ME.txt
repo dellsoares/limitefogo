@@ -1,0 +1,30 @@
+PÁGINA CURSOS E TREINAMENTOS — LIMIT É FOGO
+Rota pública: https://limit.ind.br/cursos/
+
+Arquivos desta pasta:
+- index.html: página do catálogo.
+- cursos.css: estilos exclusivos da página.
+- cursos.js: pop-ups de detalhes e formulário.
+- assets/og-cursos.jpg: imagem de compartilhamento social.
+
+Dependências já existentes na raiz:
+- /styles.css e /script.js
+- /assets/logo.webp e /assets/outdoor_line.webp
+- imagens das sete landing pages em suas respectivas pastas.
+
+Funcionalidades:
+- Catálogo conciso com sete frentes de capacitação.
+- Cada card abre um pop-up com resumo, link para a landing page técnica e atalho para o formulário com o treinamento pré-selecionado.
+- Links diretos para as sete landing pages.
+- Formulário com nome, empresa/instituição, telefone, treinamento, cidade, participantes, modalidade, período e observações.
+- Envio abre o WhatsApp comercial (31) 98831-0690 com a mensagem preenchida.
+- O site não armazena os dados; a pessoa revisa e confirma o envio no WhatsApp.
+
+Publicação recomendada:
+1. Faça backup da versão atual do site.
+2. Envie o ZIP completo atualizado para a raiz pública, mantendo os caminhos relativos. Isso também publica os novos links “Cursos” no menu, o CTA da Home, o sitemap atualizado e a página institucional.
+3. Se optar por publicar somente esta pasta, envie seu conteúdo para /cursos/ e confirme que as dependências da raiz e as sete pastas de landing pages já estão publicadas.
+4. Teste o menu desktop/mobile, os sete pop-ups, os links das páginas técnicas e o formulário em celular e computador.
+
+Observação editorial:
+A página não publica cargas horárias, datas, vagas, certificações ou pré-requisitos genéricos. As informações específicas ficam nas landing pages e são confirmadas conforme a função, a atividade e os requisitos aplicáveis.

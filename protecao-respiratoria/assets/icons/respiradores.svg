@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img">
+<defs>
+ <linearGradient id="r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6a70"/><stop offset=".42" stop-color="#d51a23"/><stop offset="1" stop-color="#65050b"/></linearGradient>
+ <linearGradient id="h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd1d3"/><stop offset=".55" stop-color="#f34b53"/><stop offset="1" stop-color="#8c0b12"/></linearGradient>
+ <filter id="s" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="7"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g filter="url(#s)" stroke="#5b050b" stroke-width="7" stroke-linejoin="round">
+ <path d="M78 105Q150 52 222 105L210 204Q150 257 90 204Z" fill="url(#r)"/>
+ <path d="M103 123Q150 93 197 123L187 183Q150 216 113 183Z" fill="#19090b" stroke="#ff9da1" stroke-width="5"/>
+ <path d="M65 126 34 148 47 188 88 180M235 126l31 22-13 40-41-8" fill="url(#h)"/>
+ <rect x="35" y="150" width="50" height="66" rx="17" fill="url(#r)"/><rect x="215" y="150" width="50" height="66" rx="17" fill="url(#r)"/>
+ <path d="M48 166h24M228 166h24" stroke="#ffb4b7" stroke-width="5"/>
+</g></svg>
