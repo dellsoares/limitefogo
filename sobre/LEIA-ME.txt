@@ -1,0 +1,32 @@
+PÁGINA INSTITUCIONAL — SOBRE A LIMIT É FOGO
+Rota: /sobre/
+
+Arquivos:
+- index.html — conteúdo institucional, metadados SEO, dados estruturados, links internos e FAQ específico.
+- sobre.css — estilos exclusivos da página.
+- assets/og-sobre.jpg — imagem de compartilhamento social.
+
+Integração:
+- Reutiliza styles.css e script.js da raiz para manter header, footer, navegação mobile, animações e botão flutuante do WhatsApp da Home.
+- As fotografias são reaproveitadas da pasta /assets da Home; não há duplicação de arquivos de imagem.
+- Os caminhos de retorno e navegação para seções da Home são absolutos.
+- O sitemap.xml da raiz foi atualizado com https://limit.ind.br/sobre/.
+- A Home recebeu um link contextual “Conheça a Limit” na seção “Por que a Limit”.
+
+Conteúdo:
+- Apresentação institucional e área de atuação.
+- Experiência técnica acumulada há mais de 15 anos, sem confundir experiência com data de constituição da empresa.
+- Perfil do instrutor Jonatas e referência à atuação em operação de resposta relacionada ao rompimento da barragem em Mariana, sem atribuir função específica não informada.
+- Estrutura para orientação e prática.
+- Projetos informados: capacitação em mineração em 2025, estudo de cenário para resgate em taludes com cordas e projeto de primeiros socorros relacionado à Lei Lucas em 2023.
+- Portfólio das sete especialidades, atendimento regional, processo de contratação e FAQ específico.
+
+Cuidados editoriais:
+- Não foram inventados nomes completos, credenciais, certificações, datas de fundação, números de clientes ou resultados.
+- Os exemplos preservam a distinção entre treinamento executado, proposta desenvolvida e público inicialmente previsto.
+- A página não promete certificação automática nem substitui responsabilidades legais ou operacionais da contratante.
+
+Publicação:
+- Enviar a pasta /sobre/ para a raiz pública do domínio, preservando /sobre/index.html e /sobre/sobre.css.
+- /sobre/assets/ contém somente a imagem OG. As demais imagens são chamadas da pasta /assets/ existente.
+- Testar header e menu mobile, CTAs do WhatsApp, links internos, FAQ, imagem social e canonical.

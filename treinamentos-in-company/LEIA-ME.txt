@@ -1,0 +1,38 @@
+LIMIT É FOGO — LANDING PAGE TREINAMENTOS IN COMPANY E IN LOCO
+
+ROTA
+https://limit.ind.br/treinamentos-in-company/
+
+OBJETIVO
+Apresentar o atendimento corporativo da Limit é Fogo para empresas, indústrias, mineradoras, prestadores de serviços, escolas e instituições que precisam capacitar equipes.
+
+DIFERENÇA ENTRE OS FORMATOS
+- In company: capacitação organizada para uma empresa ou grupo específico, com escopo planejado conforme atividades e necessidades da contratante. O local pode ser definido na proposta.
+- In loco: execução nas instalações da contratante ou no próprio ambiente de trabalho, sujeita à análise de acesso, estrutura, equipamentos, segurança e viabilidade das práticas.
+
+CONTEÚDO
+- Apresentação dos formatos.
+- Portfólio com NR-33, NR-35, resgate técnico industrial, treinamentos para mineração, primeiros socorros/Lei Lucas e proteção respiratória.
+- Processo de levantamento da necessidade, planejamento, estrutura e cronograma.
+- Públicos atendidos, região e perguntas frequentes.
+- Formulário de orçamento que abre o WhatsApp com as informações preenchidas.
+
+SEO
+- Title e meta description exclusivos.
+- Canonical: https://limit.ind.br/treinamentos-in-company/
+- Open Graph e Twitter Cards.
+- Dados estruturados Service, WebPage, BreadcrumbList e FAQPage.
+- Termos trabalhados: treinamentos in company, treinamentos in loco, treinamento dentro da empresa, treinamento para empresas, capacitação de equipes, treinamento de segurança do trabalho em Conselheiro Lafaiete e região.
+
+IMAGENS
+- Fotografias reais já existentes no site da Limit: sala de treinamento, atividade externa, preparação de equipamentos, primeiros socorros, equipe com cordas e instrutor.
+- Não foram geradas imagens genéricas nem atribuídas atividades não comprovadas à equipe.
+
+PUBLICAÇÃO
+- Enviar a pasta treinamentos-in-company inteira para a raiz pública do domínio.
+- A rota deve resolver em /treinamentos-in-company/.
+- O pacote completo inclui Home, FAQ, Resgate, NR-33, NR-35, Mineração e esta nova landing.
+- Após publicar, testar formulário, WhatsApp, menu mobile, galeria, cards, canonical, imagens e links internos.
+
+CONTATO
+WhatsApp: (31) 98831-0690.

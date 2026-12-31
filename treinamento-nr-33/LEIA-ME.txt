@@ -1,0 +1,47 @@
+LIMIT É FOGO — LANDING PAGE NR-33 | ESPAÇOS CONFINADOS
+
+ROTA DEFINITIVA
+https://limit.ind.br/treinamento-nr-33/
+
+ARQUIVOS
+- index.html: página, metadados SEO, dados estruturados, FAQ e formulário WhatsApp.
+- styles.css: identidade visual compartilhada com a landing Resgate Técnico Industrial, com ajustes próprios da NR-33.
+- script.js: menu mobile, animações, cards interativos, galeria, formulário e botão flutuante.
+- assets/: fotografias reais da Limit, logo, imagem Open Graph e pictogramas da família visual já aprovada.
+
+IDENTIDADE VISUAL
+- Reutiliza a mesma família de seis pictogramas 3D vermelho/preto já aprovada na landing Resgate Técnico Industrial, preservando unidade visual entre as páginas. Não é necessário gerar ou enviar novos ícones para esta versão.
+- Paleta: preto predominante, branco para leitura e vermelho institucional #c40c15.
+- Tipografia, animações, cards flipáveis, galeria e estrutura responsiva alinhadas à primeira landing page.
+
+SEO
+- Title e description próprios.
+- Canonical: https://limit.ind.br/treinamento-nr-33/
+- Meta robots index, follow.
+- Open Graph e Twitter Cards.
+- Dados estruturados Service, WebPage, BreadcrumbList e FAQPage.
+- Palavras-chave aplicadas de forma natural: treinamento NR-33 para empresas em Conselheiro Lafaiete; curso NR-33 em Conselheiro Lafaiete; trabalhador autorizado; vigia; supervisor de entrada; treinamento prático em espaços confinados.
+
+CONTEÚDO NORMATIVO
+- Baseado na versão da NR-33 publicada pelo Ministério do Trabalho e Emprego, cuja página de arquivo foi atualizada em 17/12/2026.
+- Trabalhador autorizado e vigia: formação inicial mínima de 16 horas; periódica de 8 horas/ano.
+- Supervisor de entrada: formação inicial mínima de 40 horas; periódica de 8 horas/ano.
+- Equipe de emergência e salvamento: formação inicial e periódica conforme plano de emergência e nível profissional do resgatista (24 ou 32 horas; periódica bienal).
+- Parte prática mínima de 50% da carga horária inicial e periódica.
+- Treinamento eventual conforme NR-01 e situações indicadas na NR-33.
+- A página diferencia capacitação de responsabilidades operacionais da organização; não promete conformidade automática.
+
+FOTOGRAFIAS
+- A página foi atualizada com registros reais adicionais enviados pelo cliente.
+- Agora a landing utiliza imagens reais de: atividade noturna, entrada em espaço confinado com SCBA, exercício com tripé, planejamento de equipamentos, conteúdo em sala, proteção respiratória, detector multigás e ventilação com insuflador e duto.
+- Não foram usadas imagens genéricas como se fossem registros da empresa.
+- Permanecem como melhorias opcionais futuras: um registro claro do vigia em comunicação com o trabalhador e cenas extras de PET/documentação no próprio ambiente operacional.
+
+PUBLICAÇÃO
+- Enviar a pasta treinamento-nr-33 inteira para a raiz pública do domínio.
+- A rota deve resolver em /treinamento-nr-33/.
+- O pacote completo também contém Home, FAQ e Resgate com links internos para a nova página.
+- Após publicar, testar formulário, WhatsApp, menu mobile, cards, galeria, canonical, imagens e links.
+
+CONTATO
+WhatsApp: (31) 98831-0690.

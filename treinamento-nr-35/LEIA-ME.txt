@@ -1,0 +1,51 @@
+LIMIT É FOGO — LANDING PAGE NR-35 | TRABALHO EM ALTURA
+
+ROTA
+https://limit.ind.br/treinamento-nr-35/
+
+ARQUIVOS
+- index.html: conteúdo, metadados SEO, dados estruturados, FAQ e formulário WhatsApp.
+- styles.css: identidade visual da landing Resgate Técnico Industrial / NR-33, com extensões próprias para NR-35.
+- script.js: menu mobile, animações, cards flipáveis, galeria, formulário e botão flutuante.
+- assets/: fotos reais disponíveis da Limit, logo, imagem Open Graph e pictogramas ilustrados da família já aprovada.
+
+IDENTIDADE VISUAL
+- Mesma linguagem visual das landing pages anteriores.
+- Pictogramas 3D vermelho/preto reaproveitados da família de ícones já aprovada.
+- Fundo escuro, tipografia branca e vermelho institucional.
+- Cards interativos, galeria horizontal, animações, CTA e formulário WhatsApp.
+
+SEO
+- Title e meta description exclusivos.
+- Canonical: https://limit.ind.br/treinamento-nr-35/
+- Meta robots index, follow.
+- Open Graph e Twitter Cards.
+- Dados estruturados Service, WebPage, BreadcrumbList e FAQPage.
+- Termos trabalhados naturalmente: treinamento NR-35 presencial em Conselheiro Lafaiete; curso NR-35 para empresas; treinamento para trabalho em altura; reciclagem NR-35; capacitação presencial NR-35; prevenção de quedas; sistemas de proteção contra quedas.
+
+CONTEÚDO NORMATIVO
+- NR-35 consultada na página vigente do Ministério do Trabalho e Emprego.
+- Aplicação: atividades com diferença de nível acima de 2 metros em relação ao nível inferior, quando houver risco de queda.
+- Formação inicial: mínimo de 8 horas, antes de iniciar a atividade.
+- Periódico: a cada dois anos, mínimo de 8 horas.
+- Eventual: conforme situação que motiva o treinamento, observadas NR-01 e NR-35.
+- A capacitação é teórica e prática.
+- Portaria MTE nº 1.259/2026 incluiu o item 35.4.5: treinamentos inicial, periódico e eventual devem ser presenciais.
+- A Portaria concedeu prazo de um ano para organizações refazerem ou complementarem presencialmente os treinamentos iniciais já realizados parcialmente de forma presencial.
+- A NR-35 exige autorização formal pela organização, considerando atividade, capacitação e aptidão clínica. O certificado não autoriza automaticamente o trabalhador.
+- A NR-35 prevê supervisão do trabalho em altura, definida pela análise de risco; não foi anunciada uma função genérica de “supervisor NR-35” com carga horária própria.
+- O treinamento geral NR-35 não substitui formação específica de acesso por cordas nem capacitação de equipes especializadas de salvamento.
+
+FOTOGRAFIAS
+- Foram utilizadas fotografias reais existentes da Limit: técnicas com cordas, equipe, preparação de equipamentos, turma externa, sala de aula e simulação.
+- As imagens são identificadas como registros de treinamento/atividade, sem afirmar que toda foto retrata especificamente uma turma NR-35.
+- Fotos adicionais que podem melhorar futuras revisões: trabalhadores em estrutura elevada/andaime, linha de vida vertical ou horizontal instalada, ancoragem em estrutura e prática de inspeção de cinturão/talabarte. Não são bloqueadoras para esta versão.
+
+PUBLICAÇÃO
+- Enviar a pasta treinamento-nr-35 inteira para a raiz pública do domínio.
+- A rota deve resolver em /treinamento-nr-35/.
+- O pacote completo inclui Home, FAQ, Resgate Técnico Industrial, NR-33 e NR-35.
+- Após publicar, testar formulário, WhatsApp, menu mobile, cards, galeria, canonical, imagens e links internos.
+
+CONTATO
+WhatsApp: (31) 98831-0690.
