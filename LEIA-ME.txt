@@ -1,0 +1,191 @@
+LIMIT É FOGO — HOME FINAL + LANDING PAGE RESGATE TÉCNICO INDUSTRIAL
+
+CONTEÚDO DO PACOTE
+- index.html: Home institucional atualizada.
+- styles.css: estilos da Home, incluindo Hero rotativo, galeria sobreposta, formulário, mapa e botão flutuante.
+- script.js: menu, accordions, animações, envio do formulário ao WhatsApp e comportamento do botão flutuante.
+- assets/: imagens, logotipo e arquivos visuais utilizados pela Home.
+- resgate-tecnico-industrial/: landing page definitiva, indexável e vinculada à Home.
+
+ALTERAÇÕES FINAIS DA HOME
+1. Hero preservado em composição, fotografia e crédito autorizados; H1 atualizado com expressões rotativas:
+   - trabalho em altura;
+   - espaços confinados;
+   - resgate industrial;
+   - situações de emergência.
+2. SEO on-page direcionado a treinamentos de segurança do trabalho em Conselheiro Lafaiete, treinamentos NR para empresas e treinamentos in company.
+3. Cards de especialidades mantidos, com títulos mais claros para NR-33, NR-35, primeiros socorros, proteção respiratória e treinamento in company.
+4. Seção “Para quem atendemos” com quatro fotografias em proporção 4:5, sobrepostas, com movimento suave contínuo e controle para pausar/retomar.
+5. Seções de diferenciais, experiência, atendimento regional e seis perguntas resumidas preservadas/complementadas.
+6. FAQ da Home direciona para /faq/, página completa que será construída na próxima etapa. A rota ainda deverá ser publicada junto com a futura página.
+7. Formulário de orçamento com nome, empresa, telefone, treinamento, cidade, participantes, período e observações. Ao enviar, abre o WhatsApp com os dados organizados na mensagem. Não há armazenamento dos dados no site.
+8. Botão flutuante do WhatsApp vermelho, circular, sem texto, com ícone, que desaparece durante a rolagem e reaparece quando ela termina.
+9. Endereço e mapa incorporado ao final da Home:
+   Rua João Cunha, 61 — Arcádia, Conselheiro Lafaiete — MG, CEP 36400-254.
+10. Dados estruturados LocalBusiness e WebSite, canonical, metadados sociais, descrição e title atualizados.
+
+LANDING PAGE RESGATE TÉCNICO INDUSTRIAL
+- Mantida em /resgate-tecnico-industrial/.
+- Canonical aponta para https://limit.ind.br/resgate-tecnico-industrial/.
+- Robots configurado como index, follow.
+- Marca, logotipo e imagens da própria Limit.
+- Identidade visual, logotipo e elementos da própria Limit preservados na landing page.
+- Formulário de orçamento e botão de WhatsApp existentes preservados.
+- Botão flutuante vermelho circular e com recolhimento durante a rolagem.
+
+PRESERVAÇÕES
+- Fotografia do Hero da Home e crédito “Foto: Douglas Magno/AFP”, conforme autorização informada.
+- Identidade visual preta/vermelha, tipografia, ticker, navegação e cards existentes.
+- Imagens e textos das seções de especialidades, experiência e conteúdo já aprovado, com ajustes pontuais de SEO.
+- WhatsApp comercial: (31) 98831-0690.
+
+PUBLICAÇÃO
+1. Faça backup do site atual antes de substituir arquivos.
+2. Envie o conteúdo da pasta do pacote para a raiz pública do domínio, mantendo a estrutura relativa:
+   /index.html
+   /styles.css
+   /script.js
+   /assets/...
+   /resgate-tecnico-industrial/index.html
+   /resgate-tecnico-industrial/styles.css
+   /resgate-tecnico-industrial/script.js
+   /resgate-tecnico-industrial/assets/...
+3. Não renomeie a pasta resgate-tecnico-industrial nem mova seus assets.
+4. A Home e a landing de Resgate ficarão ativas após o envio. A rota /faq/ está vinculada nos menus e CTAs, mas a página completa será construída na próxima etapa.
+5. Após a publicação, testar formulário (abertura e conteúdo da mensagem no WhatsApp), menu mobile, links, mapa, carrossel de imagens e indexação.
+6. O formulário abre o WhatsApp e não envia os dados automaticamente; a pessoa ainda precisa confirmar o envio dentro do aplicativo.
+
+NOTAS DE SEO
+- A Home trabalha termos amplos e locais.
+- NR-33, NR-35, Resgate Técnico Industrial, Lei Lucas, Mineração e Proteção Respiratória são apresentados como especialidades, sem tentar concentrar todas as intenções de busca em uma única página.
+- As páginas específicas de cada serviço deverão aprofundar suas próprias palavras-chave quando forem produzidas.
+- Não foram adicionadas cargas horárias, certificações ou credenciais que não estejam confirmadas no material existente.
+
+
+PÁGINA FAQ — NOVA ENTREGA
+- /faq/index.html: central completa de perguntas e respostas.
+- /faq/faq.css: identidade visual e responsividade da central.
+- /faq/faq.js: menu mobile, busca, accordions aninhados e botão flutuante.
+- A página contém 10 categorias e 72 perguntas, com busca interna e links para referências oficiais.
+- A rota /faq/ está indexável, com canonical próprio, metadados sociais, BreadcrumbList e FAQPage em JSON-LD.
+- O conteúdo distingue requisitos das NRs e da Lei Lucas de informações comerciais que precisam ser confirmadas em cada proposta.
+- Para publicar, envie a pasta /faq/ inteira mantendo a estrutura:
+  /faq/index.html
+  /faq/faq.css
+  /faq/faq.js
+- A Home já contém links para /faq/. Não é necessário alterar novamente o arquivo da Home.
+
+
+NOVA LANDING PAGE NR-33
+- Rota: /treinamento-nr-33/
+- A Home, a página Resgate Técnico Industrial e o FAQ receberam links internos para a nova landing.
+- Consulte /treinamento-nr-33/LEIA-ME.txt para instruções específicas.
+
+
+NOVA LANDING PAGE NR-35
+- Rota: /treinamento-nr-35/
+- Landing construída com a identidade visual da página Resgate Técnico Industrial, incluindo família de ícones ilustrados.
+- Fotos utilizadas: registros existentes da Limit de cordas, preparação de equipamentos, turmas, sala de aula e simulação.
+- Conteúdo normativo atualizado com a Portaria MTE nº 1.259/2026: treinamentos inicial, periódico e eventual presenciais; carga mínima inicial de 8h; periódico bienal de 8h.
+- Não foi criada promessa de certificação ou autorização automática; a autorização formal e a aptidão são responsabilidades da organização.
+- Home, NR-33, Resgate e FAQ atualizados com links internos.
+
+STATUS DE PRODUÇÃO — 31/12/2026
+- Concluídas: Home, FAQ, Resgate Técnico Industrial, NR-33 e NR-35.
+- Landing pages concluídas: Resgate Técnico Industrial; NR-33; NR-35; Treinamentos para Mineração; Treinamentos In Company/In Loco; Primeiros Socorros/Lei Lucas; Proteção Respiratória.
+
+
+NOVA LANDING PAGE — TREINAMENTOS PARA MINERAÇÃO
+- Rota: /treinamentos-para-mineracao/
+- Home, FAQ, NR-33, NR-35 e Resgate Técnico Industrial atualizados com links internos.
+- Conteúdo técnico alinhado à NR-22 atualizada em 2026, com distinção entre treinamento introdutório geral e específico na função.
+- A página não apresenta uma carga horária única para qualquer curso de mineração e esclarece a responsabilidade da organização pelo PGR, PAE e PAEBM.
+- Experiência de capacitação de mineradora multinacional em 2025 conforme NBR 16710 já constava na Home e foi aproveitada.
+- A experiência do instrutor no contexto de Mariana foi incluída sem atribuir função específica não informada.
+- Imagens utilizadas são registros de treinamento e equipamentos já existentes no site; não foram usadas imagens do desastre de Mariana.
+
+
+NOVA LANDING PAGE — TREINAMENTOS IN COMPANY E IN LOCO
+- Rota: /treinamentos-in-company/
+- Página criada com a identidade visual aprovada das landing pages anteriores.
+- Explica a diferença entre atendimento in company e execução in loco.
+- Apresenta as frentes de capacitação: NR-33, NR-35, resgate técnico industrial, mineração, primeiros socorros/Lei Lucas e proteção respiratória.
+- Fotos reais da Limit reaproveitadas da Home e das landing pages já aprovadas.
+- Formulário envia os dados preenchidos para o WhatsApp, sem armazenar os dados no site.
+- Home, FAQ, NR-33, NR-35, Resgate e Mineração atualizados com links internos.
+
+- Sitemap estático atualizado com as sete rotas públicas atualmente concluídas: Home, FAQ, Resgate, NR-33, NR-35, Mineração e In Company.
+- FAQ ampliado com categoria própria para Treinamentos In Company e In Loco, oito perguntas visíveis e dados estruturados sincronizados.
+
+- Nova landing page: /primeiros-socorros/ com foco em Lei Lucas, três públicos de decisão e FAQ especial.
+- Landing pages padronizadas com o mesmo header e footer da Home.
+
+NOVA LANDING PAGE — PROTEÇÃO RESPIRATÓRIA
+- Rota: /protecao-respiratoria/
+- Conteúdo alinhado à NR-06, à Portaria Consolidada MTE nº 2/2026 e às recomendações do Programa de Proteção Respiratória da Fundacentro.
+- Inclui orientações sobre riscos respiratórios, tipos de respiradores, filtros, ajuste, vedação, conservação, limitações e integração ao PPR.
+- A página diferencia capacitação da seleção técnica de respiradores e da elaboração/gestão do PPR. Não promete carga horária universal, ensaio formal de vedação, laudos ou autorização automática.
+- Foram reaproveitadas fotografias reais já existentes no site; não é necessário enviar novas fotos para esta versão.
+- Home, navegação das landing pages, FAQ e sitemap atualizados para a nova rota.
+
+
+STATUS FINAL DAS LANDING PAGES
+- Home: concluída.
+- FAQ completo: concluído e atualizado com a categoria de Proteção Respiratória.
+- Resgate Técnico Industrial: concluída.
+- NR-33: concluída.
+- NR-35: concluída.
+- Treinamentos para Mineração: concluída.
+- Treinamentos In Company e In Loco: concluída.
+- Primeiros Socorros e Lei Lucas: concluída.
+- Proteção Respiratória: concluída.
+- Não há landing pages pendentes na sequência aprovada.
+
+
+STATUS DO ESCOPO ORIGINAL (ARQUITETURA DE 10 PÁGINAS) — ATUALIZADO EM 31/12/2026
+- Home: concluída.
+- Cursos e Treinamentos (/cursos/): pendente de produção.
+- Sobre / A Limit (/sobre/): concluída.
+- Sete landing pages: concluídas — Resgate Técnico Industrial, NR-33, NR-35, Mineração, In Company/In Loco, Primeiros Socorros/Lei Lucas e Proteção Respiratória.
+- FAQ (/faq/): página complementar concluída e atualizada.
+
+Resta somente a página institucional /cursos/ para completar o escopo original de dez páginas estratégicas.
+
+
+NOVA PÁGINA INSTITUCIONAL — SOBRE A LIMIT
+- Rota: /sobre/
+- Página criada com o mesmo header, navegação, footer, botão flutuante e identidade visual da Home.
+- Reutiliza o CSS e o JavaScript globais da raiz; estilos exclusivos estão em /sobre/sobre.css.
+- Conteúdo institucional, experiência de campo, instrutor, estrutura, projetos, especialidades, região, processo de contratação e FAQ próprio.
+- A experiência do instrutor em Mariana é descrita sem atribuir função específica não informada.
+- A Home recebeu um link contextual para /sobre/ na seção “Por que a Limit”.
+- Sitemap atualizado com a rota /sobre/.
+- O arquivo /sobre/LEIA-ME.txt contém as orientações de publicação.
+
+
+PÁGINA FINAL DO ESCOPO ORIGINAL — CURSOS E TREINAMENTOS
+- Rota: /cursos/
+- Arquivos: /cursos/index.html, /cursos/cursos.css, /cursos/cursos.js e /cursos/assets/og-cursos.jpg.
+- Catálogo conciso com sete frentes: Resgate Técnico Industrial, NR-33, NR-35, Mineração, In Company/In Loco, Primeiros Socorros/Lei Lucas e Proteção Respiratória.
+- Cada card oferece resumo em pop-up e link direto para a landing page técnica correspondente.
+- O formulário coleta nome, empresa/instituição, telefone, treinamento, cidade, participantes, modalidade, período e informações adicionais.
+- Ao enviar, abre o WhatsApp comercial (31) 98831-0690 com a mensagem preenchida. O site não armazena os dados; a pessoa revisa e confirma o envio no aplicativo.
+- O catálogo não inventa carga horária, calendário, vagas, certificações ou pré-requisitos. Os detalhes são remetidos às landing pages e confirmados na proposta.
+- A Home recebeu link para o catálogo; o item “Cursos” foi incluído na navegação das páginas existentes.
+- Sitemap atualizado com /cursos/.
+
+STATUS FINAL — ARQUITETURA ORIGINAL DE 10 PÁGINAS
+- Home: concluída.
+- Cursos e Treinamentos (/cursos/): concluída.
+- Sobre / A Limit (/sobre/): concluída.
+- Sete landing pages: concluídas — Resgate Técnico Industrial, NR-33, NR-35, Mineração, In Company/In Loco, Primeiros Socorros/Lei Lucas e Proteção Respiratória.
+- FAQ (/faq/): página complementar concluída.
+- Escopo original de dez páginas institucionais e comerciais finalizado.
+
+
+SEO TÉCNICO E VISIBILIDADE EM IA
+- robots.txt, sitemap.xml com imagens, llms.txt e llms-full.txt incluídos na raiz.
+- JSON-LD padronizado, títulos e descrições revisados, metadados sociais e favicons atualizados.
+- analytics-events.js prepara eventos no dataLayer, mas GA4/GTM não estão ativos até receber o ID/container autorizado.
+- Leia SEO-IMPLEMENTACAO.md antes de publicar e siga o checklist pós-publicação.
+- A avaliação de 90 dias começa na publicação do novo pacote e na validação de rastreamento, não na data de criação dos arquivos.

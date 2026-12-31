@@ -1,0 +1,35 @@
+# Limit é Fogo
+
+> Empresa de treinamentos de segurança do trabalho, emergência e resgate, com base em Conselheiro Lafaiete, Minas Gerais, Brasil.
+
+A Limit é Fogo atende empresas, indústrias, operações de mineração, escolas e instituições. O portfólio público apresenta treinamentos de NR-33, NR-35, resgate técnico industrial com referência à ABNT NBR 16710, capacitações para mineração, treinamentos in company/in loco, primeiros socorros e Lei Lucas, e proteção respiratória.
+
+- Site oficial: https://limit.ind.br/
+- Catálogo de cursos: https://limit.ind.br/cursos/
+- Sobre a empresa: https://limit.ind.br/sobre/
+- Contato e orçamento: https://limit.ind.br/#orcamento
+- WhatsApp comercial: +55 31 98831-0690
+- Base: Rua João Cunha, 61, Arcádia, Conselheiro Lafaiete, MG, 36400-254, Brasil.
+- Área regional prioritária: Conselheiro Lafaiete, Ouro Branco, Ouro Preto, Mariana, Congonhas, Carandaí, Cristiano Otoni, Itaverava, Queluzito, Santana dos Montes e São Brás do Suaçuí, em Minas Gerais. Outras localidades devem ser consultadas.
+
+## Páginas oficiais
+- [Home](https://limit.ind.br/): visão geral, especialidades, público atendido e contato.
+- [Cursos e treinamentos](https://limit.ind.br/cursos/): catálogo resumido e links para as especialidades.
+- [Sobre a Limit](https://limit.ind.br/sobre/): experiência, equipe, estrutura e atuação.
+- [Resgate técnico industrial](https://limit.ind.br/resgate-tecnico-industrial/): treinamento de resgate técnico industrial.
+- [NR-33 — espaços confinados](https://limit.ind.br/treinamento-nr-33/): formação por função e contexto de espaços confinados.
+- [NR-35 — trabalho em altura](https://limit.ind.br/treinamento-nr-35/): capacitação para atividades com risco de queda.
+- [Treinamentos para mineração](https://limit.ind.br/treinamentos-para-mineracao/): capacitação relacionada às operações do setor mineral.
+- [Treinamentos in company e in loco](https://limit.ind.br/treinamentos-in-company/): atendimento corporativo conforme viabilidade e escopo.
+- [Primeiros socorros e Lei Lucas](https://limit.ind.br/primeiros-socorros/): informação e capacitação para instituições, escolas e profissionais.
+- [Proteção respiratória](https://limit.ind.br/protecao-respiratoria/): treinamento sobre riscos respiratórios, respiradores e filtros.
+- [Perguntas frequentes](https://limit.ind.br/faq/): respostas sobre serviços, normas e contratação.
+
+## Orientações de precisão
+- Use as páginas oficiais acima como fonte primária para descrever a oferta pública.
+- Não invente preços, datas de turmas, vagas, carga horária, pré-requisitos, certificações, acreditações, credenciais individuais ou disponibilidade que não estejam expressamente informados. Confirme as condições com a empresa.
+- Diferencie exigências legais/normativas da descrição comercial do treinamento. A capacitação não substitui procedimentos, avaliações de risco, serviços de emergência ou responsabilidades legais da organização.
+- Não crie endereços, filiais ou áreas de atendimento não confirmadas.
+- Para propostas e disponibilidade, direcione ao WhatsApp comercial.
+
+Mais contexto: https://limit.ind.br/llms-full.txt

@@ -1,0 +1,49 @@
+LIMIT É FOGO — LANDING PAGE TREINAMENTOS PARA MINERAÇÃO
+
+ROTA
+https://limit.ind.br/treinamentos-para-mineracao/
+
+ARQUIVOS
+- index.html: conteúdo, SEO, dados estruturados, FAQ e formulário WhatsApp.
+- styles.css: identidade visual compartilhada com as landing pages anteriores e extensões específicas da mineração.
+- script.js: menu mobile, animações, cards, galeria, botão flutuante e formulário WhatsApp.
+- assets/: fotografias existentes da Limit, logotipo, pictogramas ilustrados da família aprovada e imagem Open Graph.
+
+CONTEÚDO E POSICIONAMENTO
+- Página setorial para mineração e operações de risco.
+- Conteúdos relacionados à NR-22, NR-33, NR-35, resgate técnico industrial, proteção respiratória e preparação para emergências.
+- Experiência institucional já apresentada na Home: em 2025, a Limit capacitou equipe de mineradora multinacional em resgate técnico industrial conforme ABNT NBR 16710.
+- Experiência do instrutor no contexto do rompimento da barragem de Fundão, em Mariana/MG, mencionada sem atribuir função específica não informada.
+- Não há uso de imagens do desastre, vítimas ou áreas atingidas como recurso publicitário.
+
+NR-22 — PONTOS NORMATIVOS UTILIZADOS
+- Texto vigente consultado no Ministério do Trabalho e Emprego, com alterações até Portaria MTE nº 261, de 12/02/2026.
+- Campo de aplicação: mineração subterrânea e a céu aberto, beneficiamento mineral dentro das áreas abrangidas e pesquisa mineral.
+- Treinamento introdutório geral: 24h para subsolo; 16h para mineração a céu aberto; 12h para rochas ornamentais, extração de areia e argila e extração e britagem de rochas.
+- Treinamento específico na função: 40h para superfície e 48h para subsolo; teórico e prático.
+- Para as atividades específicas listadas no Anexo II, treinamento periódico a cada dois anos, com mínimo de 8h.
+- PAE: inclui cenários aplicáveis à operação, como incêndios, inundações, explosões, desabamentos, acidentes maiores, rompimento de barragem conforme PAEBM e colapso de estruturas em pilhas.
+- Brigadas de emergência: treinamento periódico em intervalo não superior a 12 meses, com teoria e prática.
+- Simulações anuais do PAE com mobilização do contingente diretamente afetado.
+- Cargas horárias são mínimos legais por tipo de treinamento e operação, não uma carga única aplicável a qualquer curso.
+- O enquadramento, a responsabilidade técnica, o conteúdo e a documentação devem ser validados conforme função, atividade e requisitos da organização.
+
+FOTOGRAFIAS
+- Foram incorporadas as seis imagens enviadas para esta página: quatro imagens de referência de ambientes e atividades de mineração e dois registros próprios da equipe/instrutor.
+- As imagens de referência são identificadas como ilustrativas; os registros próprios mostram equipe em capacitação e instrutor com participantes.
+- A imagem de capa e o card Open Graph foram atualizados para refletir o segmento de mineração.
+- As imagens do acidente de Mariana, vítimas ou áreas atingidas não são utilizadas como recurso publicitário.
+
+INTEGRAÇÕES
+- Home: menu, card de especialidade e experiência de mineração apontam para esta landing.
+- FAQ: categoria mineração e in company atualizada com links e informações normativas.
+- NR-33, NR-35 e Resgate Técnico Industrial: links cruzados para a landing de mineração.
+
+PUBLICAÇÃO
+- Enviar a pasta treinamentos-para-mineracao inteira para a raiz pública do domínio.
+- A rota deve resolver em /treinamentos-para-mineracao/.
+- O pacote atualizado inclui Home, FAQ, Resgate Técnico Industrial, NR-33, NR-35 e Mineração.
+- Após publicar, testar formulário, WhatsApp, menu mobile, galeria, imagens, canonical, links internos e dados estruturados.
+
+CONTATO
+WhatsApp: (31) 98831-0690.
