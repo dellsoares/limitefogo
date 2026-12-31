@@ -21,7 +21,7 @@
         'Níveis, pré-requisitos, carga horária e atividades práticas dependem do escopo confirmado.',
         'A proposta considera a necessidade e as condições da operação.'
       ],
-      href: '/resgate-tecnico-industrial/',
+      href: '/limitefogo/resgate-tecnico-industrial/',
       select: 'Resgate Técnico Industrial — NBR 16710'
     },
     nr33: {
@@ -33,7 +33,7 @@
         'Carga horária, conteúdo e periodicidade dependem da função e dos requisitos normativos aplicáveis.',
         'A organização deve avaliar os riscos e manter os controles exigidos para a atividade.'
       ],
-      href: '/treinamento-nr-33/',
+      href: '/limitefogo/treinamento-nr-33/',
       select: 'NR-33 — Espaços Confinados'
     },
     nr35: {
@@ -45,7 +45,7 @@
         'Carga horária, conteúdo e critérios variam conforme a situação e a norma vigente.',
         'A capacitação não substitui análise de risco, autorização, aptidão ou os controles da organização.'
       ],
-      href: '/treinamento-nr-35/',
+      href: '/limitefogo/treinamento-nr-35/',
       select: 'NR-35 — Trabalho em Altura'
     },
     mineracao: {
@@ -57,7 +57,7 @@
         'O conteúdo deve observar os requisitos aplicáveis à operação e aos trabalhadores envolvidos.',
         'A página técnica explica a abordagem e os limites de cada responsabilidade.'
       ],
-      href: '/treinamentos-para-mineracao/',
+      href: '/limitefogo/treinamentos-para-mineracao/',
       select: 'Treinamentos para Mineração'
     },
     incompany: {
@@ -69,7 +69,7 @@
         'Estrutura, equipamentos, acesso e responsabilidades precisam ser alinhados previamente.',
         'A proposta pode reunir diferentes especialidades, conforme a demanda.'
       ],
-      href: '/treinamentos-in-company/',
+      href: '/limitefogo/treinamentos-in-company/',
       select: 'Treinamento In Company / In Loco'
     },
     socorros: {
@@ -81,7 +81,7 @@
         'Conteúdo, duração, formato e documentação devem ser confirmados conforme o programa.',
         'A capacitação não substitui os serviços de emergência nem os protocolos institucionais.'
       ],
-      href: '/primeiros-socorros/',
+      href: '/limitefogo/primeiros-socorros/',
       select: 'Primeiros Socorros / Lei Lucas'
     },
     respiratoria: {
@@ -93,7 +93,7 @@
         'Ensaios formais, avaliações e serviços específicos não são presumidos como parte do treinamento.',
         'O escopo depende dos riscos, dos equipamentos e das necessidades da organização.'
       ],
-      href: '/protecao-respiratoria/',
+      href: '/limitefogo/protecao-respiratoria/',
       select: 'Proteção Respiratória'
     }
   };
